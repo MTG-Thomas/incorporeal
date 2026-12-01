@@ -13,16 +13,7 @@
 import { spawnSync } from "node:child_process";
 
 /** Advisories with no patched release. Delete an entry once upstream ships one. */
-const ALLOWED = [
-	{
-		ghsa: "GHSA-fc5q-39xc-vjpf",
-		package: "picomatch",
-		reason:
-			"ReDoS in extglobs; no patched release exists (4.0.7 is the newest and is within the affected range).",
-		// Reached through `agents` -> @rolldown/plugin-babel and its vite peer, which the Worker uses via agents/harness/pi.
-		tracking: "https://github.com/advisories/GHSA-fc5q-39xc-vjpf"
-	}
-];
+const ALLOWED = [];
 
 // `npm` is a .cmd shim on Windows, which needs a shell; on Linux (where CI runs)
 // it is an ordinary executable and spawning directly avoids the shell entirely.

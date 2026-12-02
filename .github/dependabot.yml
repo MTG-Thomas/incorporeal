@@ -4,3 +4,10 @@ updates:
     directory: /
     schedule:
       interval: daily
+    ignore:
+      # Keep @types/node aligned with the Node runtime floor (engines >=22.19,
+      # CI on Node 22). A newer types major would typecheck APIs that do not
+      # exist at runtime. Drop this ignore when the runtime floor moves.
+      - dependency-name: "@types/node"
+        update-types:
+          - version-update:semver-major

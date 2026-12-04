@@ -25,7 +25,7 @@
     "agents": "^0.34.1"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "^1.10.1",
+    "@cloudflare/vitest-plugin": "^1.10.2",
     "@cloudflare/workers-types": "^5.20261129.1",
     "@types/node": "^22.20.7",
     "typescript": "^7.0.2",

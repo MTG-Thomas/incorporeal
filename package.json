@@ -21,7 +21,7 @@
   "dependencies": {
     "@earendil-works/chord": "^1.6.0",
     "@earendil-works/pi-ai": "^1.6.0",
-    "@earendil-works/pi-durable": "^1.6.1",
+    "@earendil-works/pi-durable": "^1.8.0",
     "agents": "^0.34.1"
   },
   "devDependencies": {

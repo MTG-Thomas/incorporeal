@@ -30,7 +30,7 @@
     "@types/node": "^22.20.8",
     "typescript": "^7.0.2",
     "vitest": "^5.0.5",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.0"
   },
   "overrides": {
     "cross-spawn": "^7.1.2",
